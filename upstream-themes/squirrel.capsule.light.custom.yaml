@@ -1,4 +1,4 @@
-# Light capsule theme for Squirrel. Save as squirrel.custom.yaml to use this example.
+# Light capsule theme matching the installed Squirrel configuration.
 patch:
   style:
     color_scheme: mist_glass_light
@@ -6,11 +6,11 @@ patch:
     candidate_list_layout: linear
     candidate_capsule: true
     candidate_spacing: 8.5
-    glass_style: clear
+    glass_style: regular
     text_orientation: horizontal
     inline_preedit: true
     inline_candidate: false
-    candidate_format: ' [label] [candidate] '
+    candidate_format: " [label] [candidate] "
     font_face: PingFangSC-Regular
     font_point: 17
     label_font_face: HelveticaNeue
@@ -33,9 +33,9 @@ patch:
     alpha: 1
   preset_color_schemes:
     mist_glass_light:
-      name: '浅灰玻璃 · 浅色模式'
+      name: 浅灰玻璃 · 浅色模式
       color_space: srgb
-      back_color: '0x28F5F5F5'
+      back_color: '0x80F5F5F5'
       border_color: '0x00000000'
       candidate_text_color: '0x262626'
       label_color: '0x525252'

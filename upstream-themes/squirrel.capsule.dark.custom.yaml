@@ -1,4 +1,4 @@
-# Dark capsule theme for Squirrel. Save as squirrel.custom.yaml to use this example.
+# Dark capsule theme matching the installed Squirrel configuration.
 patch:
   style:
     color_scheme: mist_glass_dark
@@ -10,7 +10,7 @@ patch:
     text_orientation: horizontal
     inline_preedit: true
     inline_candidate: false
-    candidate_format: ' [label] [candidate] '
+    candidate_format: " [label] [candidate] "
     font_face: PingFangSC-Regular
     font_point: 17
     label_font_face: HelveticaNeue
